@@ -131,7 +131,7 @@ process_country <- function(df) {
       arrange(desc(n_age_groups)) |>
       slice(1) |>
       ungroup() |>
-      select(iso3c, date, le, source_le = source)
+      select(iso3c, date, le, source_le = source, n_age_groups_le = n_age_groups)
 
     # Merge best LE into ASMR data (not requiring source match)
     dd_asmr <- dd_asmr |>
